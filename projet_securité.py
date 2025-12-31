@@ -9,8 +9,8 @@ from selenium.webdriver.common.keys import Keys
 
 print("=== Démarrage du script Facebook ===")
 
-FACEBOOK_EMAIL = "trabelsihiba6688@gmail.com"
-FACEBOOK_PASSWORD = "yasmine123"
+FACEBOOK_EMAIL = ""   #mon email
+FACEBOOK_PASSWORD = ""   # mon mdp
 MESSAGE_A_ENVOYER = "Salut "
 
 try:
